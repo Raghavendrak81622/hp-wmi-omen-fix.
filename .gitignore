@@ -1,0 +1,11 @@
+*.ko
+*.o
+*.mod
+*.mod.c
+*.cmd
+.tmp_versions
+modules.order
+Module.symvers
+omen_pp_compat.h
+.hp-wmi*
+*.ko.zst
